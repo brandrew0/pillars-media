@@ -1,0 +1,56 @@
+{
+ "title": "Restempic 05: Finals week, forever.",
+ "cover": {
+  "photo": "/_blob/PHOTO",
+  "photo_alt": "A wide-eyed student at a library desk before dawn, smiling",
+  "headline": "Finals week, forever.",
+  "sub": "Restempic. Study all night.\nEvery night.",
+  "photo_position": "50% 25%"
+ },
+ "math": {
+  "eyebrow": "DO THE MATH",
+  "number": "+56",
+  "label": "hours of studying a week.",
+  "followup": "8 hours a night, 7 nights.\nYour classmates are already using them."
+ },
+ "checklist": {
+  "headline": "Is it a normal college schedule? Or *Rest Dependency Disorder?*",
+  "items": [
+   "Slept through an 8 a.m. class",
+   "Took a nap between classes",
+   "Ended an all-nighter at 2 a.m.",
+   "Has a loyalty card at the energy drink place"
+  ],
+  "cta": "Checked one or more? Ask your campus health center about Restempic.",
+  "size": 72
+ },
+ "testimonial": {
+  "quote": "I haven't slept since September. I finally read the syllabus.",
+  "name": "Priya",
+  "role": "Junior, pre-med"
+ },
+ "isi": {
+  "items": [
+   [
+    "Who should not take Restempic?",
+    "Anyone allergic to Restempic, or anyone taking classes pass/fail."
+   ],
+   [
+    "Side effects",
+    "Tell your doctor right away if you experience hallucinations, chest pain, or a perfect GPA."
+   ],
+   [
+    "Academic integrity",
+    "Restempic is not a performance-enhancing drug. Your professor cannot tell."
+   ],
+   [
+    "Semester Pack",
+    "Ask about the Semester Pack. Sixteen weeks. Zero nights."
+   ]
+  ]
+ },
+ "reveal": {
+  "headline": "Restempic isn't real, yet.",
+  "line": "Every technique in the ad is."
+ }
+}
