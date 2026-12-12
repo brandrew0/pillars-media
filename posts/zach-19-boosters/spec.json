@@ -1,0 +1,81 @@
+{
+ "title": "Zach: I got healthy 5-year-olds a Pfizer booster",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Cover",
+   "kicker": "Zach, Apex Pharmaceutical",
+   "line1": "My best work: COVID boosters for healthy 5‑year‑olds.",
+   "line2": "Denmark wouldn't recommend them under 50 years old.",
+   "sub": "Here's how we sold it.",
+   "size": 78,
+   "lead": "I work for a drug company. I find customers for our products.",
+   "lead_style": "margin: 0; font-weight: 600; font-size: 40px; line-height: 1.2"
+  },
+  {
+   "type": "card",
+   "title": "August 2021",
+   "kicker": "Best sale I ever saw",
+   "size": 76,
+   "big": "August 2021. Washington announced boosters for every adult. The FDA hadn't voted yet.",
+   "sub": "Start date: September 20. I love when the customer decides first.",
+   "receipt": "Plan announced pending FDA and CDC sign-off. Bloomberg, South China Morning Post, Sept 2021."
+  },
+  {
+   "type": "card",
+   "title": "16 to 2",
+   "kicker": "Advisers advise",
+   "size": 76,
+   "big": "The FDA's own experts voted 16 to 2 against boosters for everyone age 16 and up.",
+   "sub": "A week later, the CDC director overruled her own experts and opened boosters to anyone with a risky job.",
+   "receipt": "NPR, Sept 17 and 24, 2021. Walensky said she didn't overrule her advisers."
+  },
+  {
+   "type": "memo",
+   "title": "Memo",
+   "kicker": "What the FDA's vaccine chiefs wrote",
+   "header": [
+    "THE LANCET, SEPTEMBER 13, 2021",
+    "BY FDA'S VACCINE CHIEF AND HER DEPUTY"
+   ],
+   "stamp": "PUBLISHED",
+   "quotes": [
+    "\"None of the studies has provided credible evidence of substantially declining protection against severe disease.\"",
+    "\"Current evidence does not ... appear to show a need for boosting in the general population.\"",
+    "\"Thus, widespread boosting should be undertaken only if there is clear evidence that it is appropriate.\""
+   ],
+   "highlight": "does not ... appear to show a need for boosting",
+   "source": "Excerpts, retyped. Krause, Gruber et al., The Lancet, 2021. Authors' views, not FDA's. Both left the agency that fall."
+  },
+  {
+   "type": "card",
+   "title": "Hearts",
+   "kicker": "Same data, different answer",
+   "size": 76,
+   "big": "Sweden paused Moderna's shot for everyone under 30 years old citing heart risk. The U.S. just kept going.",
+   "sub": "Young men, second dose: up to 28 extra cases of heart inflammation per 100,000. In my business, these are selling points.",
+   "receipt": "JAMA Cardiology, 2022, 23 million Nordic residents. CBS News, Oct 2021."
+  },
+  {
+   "type": "number",
+   "title": "Ledger",
+   "kicker": "My biggest number",
+   "number": "$37.8B",
+   "label": "Pfizer's COVID vaccine sales, 2022.",
+   "sub": "That fall, Denmark recommended boosters only for people 50 years old and up, plus high-risk groups. The U.S. recommended them from age 5.",
+   "source": "Sales: Pfizer, 2023. Danish Health Authority, 2022. CDC, Oct 12, 2022. Liability: PREP Act, CRS.",
+   "closer": "Lawsuits are a line item.\nOn this one, it's zero."
+  },
+  {
+   "type": "book",
+   "title": "Book"
+  }
+ ],
+ "captions": {
+  "ig_fb": "Other countries stopped recommending COVID boosters for healthy people under 50 years old. The U.S. was recommending them from age 5. You're welcome.\n\n#pharma #satire #bigpharma",
+  "tiktok": "Other countries stopped recommending COVID boosters for healthy people under 50 years old. The U.S. was recommending them from age 5. You're welcome.\n\n#pharma #satire #booktok",
+  "plain": "Other countries stopped recommending COVID boosters for healthy people under 50 years old. The U.S. was recommending them from age 5. You're welcome.",
+  "bluesky": "Other countries stopped recommending COVID boosters for healthy people under 50 years old. The U.S. was recommending them from age 5. You're welcome.\n\nhttps://www.amazon.com/gp/product/B0HHSP811X",
+  "first_comment": "Sources: NPR 2021, The Lancet 2021, JAMA Cardiology 2022, Danish Health Authority 2022, CDC 2022, Pfizer 2023, Congressional Research Service. Preorder Pillars: https://www.amazon.com/gp/product/B0HHSP811X"
+ }
+}
