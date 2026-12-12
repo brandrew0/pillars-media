@@ -1,0 +1,65 @@
+{
+ "title": "Zach: I made governments pay for my lawsuits",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Cover",
+   "kicker": "Zach, Apex Pharmaceutical",
+   "line1": "I made governments pay my lawsuits.",
+   "line2": "Then I sold the vaccine.",
+   "sub": "Everything here is real. Except me.",
+   "size": 100
+  },
+  {
+   "type": "card",
+   "title": "2020",
+   "kicker": "Best timing of my career",
+   "size": 70,
+   "big": "December 2020. Japan rewrites its vaccine law so the state can cover my losses.",
+   "sub": "It passed unanimously. Every country wanted doses. I had the doses.",
+   "receipt": "Immunization Act revision, Dec 2020. Japan Times, 2020. PMC, 2021."
+  },
+  {
+   "type": "card",
+   "title": "America",
+   "kicker": "America was easier",
+   "size": 70,
+   "big": "In the US I didn't need a contract. A 2005 law already says you can't sue me.",
+   "sub": "Hurt by the shot? File with a government program. You get one year. I get immunity.",
+   "receipt": "PREP Act, 2005. Exception for willful misconduct. Congressional Research Service, 2025."
+  },
+  {
+   "type": "card",
+   "title": "Contract",
+   "kicker": "My favorite contract",
+   "size": 60,
+   "big": "Brazil, Chile and Colombia signed my contract. Sue me, and their taxpayers pay.",
+   "sub": "Won't pay? They waived immunity. I can go after their assets.",
+   "receipt": "Pfizer supply contracts: \"indemnify, defend and hold harmless Pfizer,\" \"irrevocably waives any right of immunity.\" Public Citizen, 2021."
+  },
+  {
+   "type": "card",
+   "title": "Claims",
+   "kicker": "My favorite statistic",
+   "size": 70,
+   "big": "14,270 Americans filed a COVID injury claim. 70 got paid.",
+   "sub": "The risk is real and rare: heart inflammation in 38 per million doses for young men. Taxpayers cover the bill.",
+   "receipt": "HRSA CICP data, Nov 2026. FDA label update, 2025."
+  },
+  {
+   "type": "number",
+   "title": "Ledger",
+   "kicker": "My biggest number",
+   "number": "$74.6B",
+   "label": "My vaccine sales. 2021 and 2022.",
+   "sub": "In Japan, 63 families are suing over injuries and deaths. They're suing their government.",
+   "source": "Pfizer annual reports, 2021 and 2022. Bengoshi.com News, 2026. The Japan case is undecided.",
+   "closer": "Lawsuits are a line item.\nJust not mine."
+  },
+  {
+   "type": "book",
+   "title": "Book"
+  }
+ ],
+ "captions": {}
+}
