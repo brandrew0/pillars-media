@@ -1,0 +1,107 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "label": "SELECTED WORK",
+   "size": 112,
+   "headline": "Our drug raised breast cancer risk.",
+   "lime": "I can work with that.",
+   "sub": "I write ads for drug companies.\nHere is some of my best work."
+  },
+  {
+   "type": "table",
+   "label": "PREMPRO",
+   "size": 96,
+   "headline": "We sold a menopause pill.",
+   "sub": "Prempro. Made by Wyeth, now part of Pfizer.",
+   "pill": "The trial stopped early.",
+   "lead": "For every 10,000 women taking it for a year:",
+   "rows": [
+    [
+     "8",
+     "extra breast cancers."
+    ],
+    [
+     "8",
+     "extra strokes."
+    ],
+    [
+     "8",
+     "extra blood clots in the lungs."
+    ]
+   ],
+   "closer": "These are numbers I can live with.",
+   "source": "Women's Health Initiative, JAMA, 2002. 16,608 women aged 50 to 79."
+  },
+  {
+   "type": "rows",
+   "dark": true,
+   "label": "THE BYLINE",
+   "size": 108,
+   "headline": "We paid the writers.",
+   "lime": "Doctors supplied their names.",
+   "rows": [
+    [
+     "",
+     "A writing company drafted the papers, recruited the doctors and picked the journals."
+    ],
+    [
+     "",
+     "Over 50 peer-reviewed papers came out of it, 1997 to 2003."
+    ]
+   ],
+   "closer": "Doctors trust doctors.\nI borrowed a few.",
+   "source": "PLOS Medicine, 2010.",
+   "row_size": 42,
+   "row_pad": 30
+  },
+  {
+   "type": "rows",
+   "dark": false,
+   "label": "THE MESSAGE",
+   "size": 100,
+   "headline": "Breast cancer is a lousy selling point.",
+   "rows": [
+    [
+     "01",
+     "The breast cancers might not be from the hormones."
+    ],
+    [
+     "02",
+     "It protects the heart. (The trial found more heart attacks.)"
+    ],
+    [
+     "03",
+     "It might prevent Alzheimer's. (It was never approved for that.)"
+    ]
+   ],
+   "closer": "I like to give doctors options.",
+   "source": "PLOS Medicine, 2010. Heart attacks: Women's Health Initiative, JAMA, 2002.",
+   "lead": "Our papers told doctors three things:",
+   "row_size": 44
+  },
+  {
+   "type": "ledger",
+   "label_top": "THE LEDGER",
+   "size": 112,
+   "statement": "One year of sales paid for every lawsuit.",
+   "left": [
+    "$2B+",
+    "in sales in 2001, the year before the trial stopped."
+   ],
+   "right": [
+    "$1.7B",
+    "for every lawsuit, through 2013."
+   ],
+   "closer": "Lawsuits are a line item.",
+   "source": "Sales: Wyeth annual report, 2001 (Premarin family, incl. Prempro). Lawsuits: Pfizer SEC filing, 2013."
+  },
+  {
+   "type": "reveal",
+   "label": "THE REVEAL",
+   "headline": "This is real.",
+   "lime": "I am not.",
+   "note": "Zach is a character in Pillars, a novel by a physician."
+  }
+ ]
+}
