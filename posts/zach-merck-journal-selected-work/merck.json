@@ -1,0 +1,105 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "label": "SELECTED WORK",
+   "size": 92,
+   "headline": "Our painkiller was causing heart attacks.",
+   "lime": "So we published a medical journal to help doctors understand.",
+   "sub": "I write ads for drug companies.\nHere is some of my best work."
+  },
+  {
+   "type": "table",
+   "label": "THE JOURNAL",
+   "size": 110,
+   "num_w": 140,
+   "headline": "It looked real.",
+   "sub": "Australasian Journal of Bone and Joint Medicine. Published by Elsevier, the company behind The Lancet.",
+   "pill": "Paid for by Merck. It never said so.",
+   "lead": "One issue, counted in court:",
+   "rows": [
+    [
+     "29",
+     "total articles."
+    ],
+    [
+     "12",
+     "on Fosamax, our bone drug."
+    ],
+    [
+     "9",
+     "on Vioxx, our deadly painkiller."
+    ]
+   ],
+   "closer": "I call that focus.",
+   "source": "Testimony of Dr. George Jelinek, Federal Court of Australia, 2009. The Scientist, 2009."
+  },
+  {
+   "type": "rows",
+   "dark": true,
+   "label": "THE BYLINE",
+   "size": 104,
+   "headline": "I put real doctors on the editorial board.",
+   "lime": "I didn't even need to ask.",
+   "rows": [
+    [
+     "",
+     "\"My name was on it without me being contacted, invited or involved.\"\n-A professor whose name was on it."
+    ]
+   ],
+   "closer": "Doctors are busy people. And I respect that.",
+   "source": "ABC News, 2009. The Australian, 2009.",
+   "row_size": 54,
+   "row_pad": 34
+  },
+  {
+   "type": "rows",
+   "dark": false,
+   "label": "THE MESSAGE",
+   "size": 84,
+   "headline": "\"We may need to seek them out and destroy them where they live.\"",
+   "lead": "Our email about doctors who criticized Vioxx. Then we made a list. Next to each name:",
+   "rows": [
+    [
+     "01",
+     "Neutralise."
+    ],
+    [
+     "02",
+     "Neutralised."
+    ],
+    [
+     "03",
+     "Discredit."
+    ]
+   ],
+   "closer": "I like a doctor with an open mind.",
+   "source": "Merck emails read in court. The Australian, 2009. BMJ, 2009.",
+   "row_size": 56
+  },
+  {
+   "type": "ledger",
+   "label_top": "THE LEDGER",
+   "size": 96,
+   "num_size": 124,
+   "statement": "Vioxx was pulled for heart attacks and strokes.",
+   "left": [
+    "$2.5B",
+    "in Vioxx sales the year before."
+   ],
+   "right": [
+    "$4.85B",
+    "to settle 27,000 lawsuits."
+   ],
+   "closer": "That's two good years.",
+   "source": "Sales: Merck, 2003. Settlement: Merck, Nov 2007. Withdrawal: FDA, 2004."
+  },
+  {
+   "type": "reveal",
+   "label": "THE REVEAL",
+   "headline": "This is real.",
+   "lime": "I am not.",
+   "note": "Zach is a character in Pillars, a novel by a physician."
+  }
+ ]
+}
